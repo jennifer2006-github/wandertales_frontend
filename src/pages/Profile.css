@@ -1,0 +1,24 @@
+.profile-page {
+  padding-bottom: 50px;
+}
+
+.profile-title {
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #ff5722;
+}
+
+.profile-post-card .card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.profile-post-card .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.profile-post-card img {
+  border-bottom: 1px solid #ddd;
+}

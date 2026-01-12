@@ -1,0 +1,56 @@
+.about-container {
+  background-image: url('/images/about-bg.jpg'); /* Add your image in public/images/ */
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  color: white;
+  position: relative;
+}
+
+.about-container::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0, 0, 0, 0.65); /* Slightly darker overlay */
+}
+
+.about-content {
+  position: relative;
+  max-width: 900px;
+  z-index: 1;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+  font-family: 'Poppins', sans-serif;
+}
+
+.about-content h1 {
+  font-size: 2.2rem; /* decreased from 3rem */
+  margin-bottom: 2rem;
+  color: #ffd700;
+  text-align: center;
+}
+
+
+.about-content p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  color: #f5f5f5;
+}
+
+.about-content strong {
+  color: #ffcc66;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-content h1 {
+    font-size: 2rem;
+  }
+  .about-content p {
+    font-size: 1rem;
+  }
+}

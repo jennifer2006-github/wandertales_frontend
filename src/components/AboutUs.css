@@ -1,0 +1,26 @@
+.about-container {
+  background-image: url('/images/about-bg.jpg'); 
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  color: white;
+  position: relative;
+}
+
+.about-container::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6); /* Overlay for readability */
+}
+
+.about-content {
+  position: relative;
+  max-width: 800px;
+  z-index: 1;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
